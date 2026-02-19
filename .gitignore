@@ -20,8 +20,3 @@
 # Gradle
 /.gradle
 
-# Gradle Kotlin DSL
-build.gradle.kts
-
-# Version Catalog
-libs.versions.toml
