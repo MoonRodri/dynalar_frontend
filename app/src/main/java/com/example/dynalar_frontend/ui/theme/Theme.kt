@@ -55,4 +55,5 @@ fun Dynalar_FrontendTheme(
         typography = Typography,
         content = content
     )
+
 }
